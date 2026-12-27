@@ -1,0 +1,55 @@
+{
+    "folder": "SAFE_Gestion_des_Stocks",
+    "app_id": "stocks",
+    "name": "SAFE Gestion des Stocks & EntrepÃ´ts (MM)",
+    "tagline": "EntrepÃ´ts multi-dÃ©pÃ´ts, mouvements, inventaires, valorisation PUMP, rÃ©gimes douaniers AT/ACT",
+    "badge": "PUMP & Douane AT/ACT",
+    "icon": "/icons/stocks.png",
+    "version": "1.0.0",
+    "accent": "#0D9488",
+    "modules": [
+        "stocks",
+        "mrpPlanning",
+        "customsRegimes",
+        "purchases",
+        "reportsExport"
+    ],
+    "default_module": "stocks",
+    "legislation": [
+        "Norme Comptable Tunisienne NCT 04 : Ã‰valuation des stocks au CoÃ»t Moyen Unitaire PondÃ©rÃ© (PUMP / CMP)",
+        "Code des Douanes Tunisien : RÃ©gimes suspensifs d'Admission Temporaire (AT) et d'AmÃ©lioration Active (ACT)",
+        "Loi de Finances : RÃ¨gles de traÃ§abilitÃ© des flux de marchandises et inventaire physique annuel obligatoire",
+        "ArrÃªtÃ©s ministÃ©riels relatifs aux cautions et garanties bancaires douaniÃ¨res"
+    ],
+    "features": [
+        "Gestion multi-magasins, dÃ©pÃ´ts rÃ©gionaux et plateformes logistiques tunisiennes",
+        "Fichier articles avec rÃ©fÃ©rences internes, codes-barres EAN13 et unitÃ©s de conditionnement",
+        "Enregistrement atomique des mouvements : RÃ©ceptions achats, Sorties fabrication, Retours et Transferts inter-dÃ©pÃ´ts",
+        "Calcul automatisÃ© en temps rÃ©el du Prix Unitaire Moyen PondÃ©rÃ© (PUMP / CMP) au millime",
+        "Gestion des inventaires tournants et annuels avec calcul et justification des Ã©carts d'inventaire",
+        "Registre rÃ©glementaire d'Admission Temporaire (AT / ACT) sous contrÃ´le des services douaniers tunisiens",
+        "Suivi des cautions douaniÃ¨res bancaires et comptes d'apurement Ã  l'exportation",
+        "Planification des Besoins MatiÃ¨res (MRP) et alertes automatiques de rÃ©approvisionnement sur seuils minimaux"
+    ],
+    "security": {
+        "key_format": "SAFE-YYYYMMDD-XXXX-XXXX-XXXX-XXXX",
+        "hardware_lock": "HW-XXXXXXXXXXXX (MAC + Carte MÃ¨re)",
+        "crypto_algorithm": "HMAC-SHA256"
+    },
+    "fiscal_compliance_tunisia": {
+        "currency": "TND (Dinar Tunisien Ã  3 dÃ©cimales)",
+        "timbre_fiscal": "1.000 DT",
+        "accounting_standard": "SystÃ¨me Comptable des Entreprises (SCE NC 01)",
+        "vat_rates": [
+            19,
+            13,
+            7
+        ],
+        "withholding_tax_rates": [
+            1.5,
+            10
+        ]
+    },
+    "icon_image": "/icons/stocks.png"
+}
+

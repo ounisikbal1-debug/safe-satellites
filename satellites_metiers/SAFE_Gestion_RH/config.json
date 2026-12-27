@@ -1,0 +1,56 @@
+{
+    "folder": "SAFE_Gestion_RH",
+    "app_id": "rh",
+    "name": "SAFE Gestion des Ressources Humaines & Talents",
+    "tagline": "Dossiers collaborateurs, contrats CDI/CDD/CIVP, suivi congÃ©s lÃ©gaux, mÃ©decine du travail & GPEC",
+    "badge": "Code du Travail Tunisien",
+    "icon": "/icons/rh.png",
+    "version": "1.0.0",
+    "accent": "#6366F1",
+    "modules": [
+        "hrDeep",
+        "hrWorkflows",
+        "hrTraining",
+        "quality",
+        "reportsExport"
+    ],
+    "default_module": "hrDeep",
+    "legislation": [
+        "Code du Travail Tunisien (Loi nÂ° 66-27 modifiÃ©e) rÃ©gissant les contrats et conditions de travail",
+        "RÃ©glementation ANETI pour les contrats d'insertion professionnelle (CIVP / SIVP, CAIP, Contrat Karama)",
+        "Articles 112 et suivants du Code du Travail : Droit au congÃ© payÃ© (1 jour par mois + bonifications d'anciennetÃ©)",
+        "DÃ©crets fixant la liste officielle des jours fÃ©riÃ©s chÃ´mÃ©s et payÃ©s en RÃ©publique Tunisienne",
+        "RÃ©glementation relative Ã  la MÃ©decine du Travail et Ã  la PrÃ©vention des Risques Professionnels"
+    ],
+    "features": [
+        "Dossier collaborateur dÃ©matÃ©rialisÃ© (IdentitÃ©, CIN, Matricule CNSS, DiplÃ´mes, PiÃ¨ces jointes)",
+        "Gestion du cycle de vie des contrats de travail : PÃ©riode d'essai, CDI, CDD et conventions ANETI (CIVP)",
+        "Module de demande et validation dÃ©matÃ©rialisÃ©e des congÃ©s payÃ©s avec calcul automatique des droits",
+        "Calendrier officiel des jours fÃ©riÃ©s nationaux et religieux tunisiens avec calcul des ponts",
+        "Suivi de la MÃ©decine du Travail (visites d'embauche, visites pÃ©riodiques, attestations d'aptitude)",
+        "Cartographie des compÃ©tences, Ã©valuation annuelle des performances et plans de formation (GPEC)",
+        "Ã‰dition automatique d'attestations de travail, certificats d'emploi et soldes de tout compte",
+        "Registre du personnel lÃ©gal et archivage sÃ©curisÃ© des sanctions, promotions et avenants"
+    ],
+    "security": {
+        "key_format": "SAFE-YYYYMMDD-XXXX-XXXX-XXXX-XXXX",
+        "hardware_lock": "HW-XXXXXXXXXXXX (MAC + Carte MÃ¨re)",
+        "crypto_algorithm": "HMAC-SHA256"
+    },
+    "fiscal_compliance_tunisia": {
+        "currency": "TND (Dinar Tunisien Ã  3 dÃ©cimales)",
+        "timbre_fiscal": "1.000 DT",
+        "accounting_standard": "SystÃ¨me Comptable des Entreprises (SCE NC 01)",
+        "vat_rates": [
+            19,
+            13,
+            7
+        ],
+        "withholding_tax_rates": [
+            1.5,
+            10
+        ]
+    },
+    "icon_image": "/icons/rh.png"
+}
+

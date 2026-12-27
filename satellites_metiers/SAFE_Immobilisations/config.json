@@ -1,0 +1,52 @@
+{
+    "folder": "SAFE_Immobilisations",
+    "app_id": "comptabilite",
+    "name": "SAFE Immobilisations & Amortissements",
+    "tagline": "Gestion des actifs corporels/incorporels, tableaux d'amortissement linÃ©aire/dÃ©gressif, Ã©critures d'inventaire",
+    "badge": "BarÃ¨mes Fiscaux DGI",
+    "icon": "/icons/immobilisations.png",
+    "version": "1.0.0",
+    "accent": "#7C3AED",
+    "modules": [
+        "assetsManagement",
+        "generalBalance",
+        "generalLedger",
+        "financialStatements",
+        "reportsExport"
+    ],
+    "default_module": "assetsManagement",
+    "legislation": [
+        "Norme Comptable Tunisienne NCT 05 relative aux immobilisations corporelles",
+        "BarÃ¨mes des taux d'amortissement fiscalement admis par la Direction GÃ©nÃ©rale des ImpÃ´ts (DGI tunisienne)",
+        "RÃ¨gles d'amortissement linÃ©aire (constat constant prorata temporis) et dÃ©gressif prÃ©vu par le Code de l'IRPP/IS"
+    ],
+    "features": [
+        "Fichier exhaustif des immobilisations avec code barre d'inventaire, localisation et centre de coÃ»t",
+        "Plans d'amortissement prÃ©visionnels automatiques calculÃ©s au prorata temporis exact",
+        "Application des taux d'amortissement lÃ©gaux : BÃ¢timents (5%), MatÃ©riel industriel (10%-20%), Informatique (33.3%)",
+        "GÃ©nÃ©ration en un clic des Ã©critures comptables annuelles de dotation aux amortissements (681 / 28x)",
+        "Gestion des cessions, mises au rebut et calcul des plus-values ou moins-values fiscales de cession",
+        "Ã‰dition du tableau d'inventaire physique des immobilisations conforme aux exigences des commissaires aux comptes"
+    ],
+    "security": {
+        "key_format": "SAFE-YYYYMMDD-XXXX-XXXX-XXXX-XXXX",
+        "hardware_lock": "HW-XXXXXXXXXXXX (MAC + Carte MÃ¨re)",
+        "crypto_algorithm": "HMAC-SHA256"
+    },
+    "fiscal_compliance_tunisia": {
+        "currency": "TND (Dinar Tunisien Ã  3 dÃ©cimales)",
+        "timbre_fiscal": "1.000 DT",
+        "accounting_standard": "SystÃ¨me Comptable des Entreprises (SCE NC 01)",
+        "vat_rates": [
+            19,
+            13,
+            7
+        ],
+        "withholding_tax_rates": [
+            1.5,
+            10
+        ]
+    },
+    "icon_image": "/icons/immobilisations.png"
+}
+

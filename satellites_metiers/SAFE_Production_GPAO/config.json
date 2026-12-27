@@ -1,0 +1,53 @@
+{
+    "folder": "SAFE_Production_GPAO",
+    "app_id": "production",
+    "name": "SAFE Production Industrielle & GPAO",
+    "tagline": "Nomenclatures BOM, Ordres de Fabrication (OF), Planification MRP & Maintenance des Ã©quipements",
+    "badge": "Industrie & GPAO",
+    "icon": "/icons/production.png",
+    "version": "1.0.0",
+    "accent": "#D97706",
+    "modules": [
+        "activities",
+        "mrpPlanning",
+        "stocks",
+        "maintenance",
+        "quality",
+        "reportsExport"
+    ],
+    "default_module": "activities",
+    "legislation": [
+        "Normes Tunisiennes homologuÃ©es (INNORPI) relatives aux procÃ©dÃ©s industriels et Ã  la traÃ§abilitÃ© de production",
+        "Norme Comptable Tunisienne NCT 04 : Ã‰valuation et valorisation des produits en cours et des produits finis",
+        "RÃ©glementation de la sÃ©curitÃ© des Ã©quipements industriels et registres de maintenance obligatoire"
+    ],
+    "features": [
+        "Gestion des nomenclatures de fabrication multi-niveaux (Bill of Materials - BOM)",
+        "CrÃ©ation, ordonnancement et suivi d'avancement des Ordres de Fabrication (OF)",
+        "Calcul des Besoins Nets (MRP) synchronisÃ© avec les stocks de composants et les commandes clients",
+        "Imputation prÃ©cise des temps machines, coÃ»ts de main-d'Å“uvre et frais gÃ©nÃ©raux d'atelier",
+        "Gestion de la maintenance assistÃ©e par ordinateur (GMAO) : Parc machines, compteurs, interventions prÃ©ventives/curatives",
+        "Module QualitÃ© & CAPA : DÃ©claration de non-conformitÃ©s, fiches de rebuts et plans d'actions correctives"
+    ],
+    "security": {
+        "key_format": "SAFE-YYYYMMDD-XXXX-XXXX-XXXX-XXXX",
+        "hardware_lock": "HW-XXXXXXXXXXXX (MAC + Carte MÃ¨re)",
+        "crypto_algorithm": "HMAC-SHA256"
+    },
+    "fiscal_compliance_tunisia": {
+        "currency": "TND (Dinar Tunisien Ã  3 dÃ©cimales)",
+        "timbre_fiscal": "1.000 DT",
+        "accounting_standard": "SystÃ¨me Comptable des Entreprises (SCE NC 01)",
+        "vat_rates": [
+            19,
+            13,
+            7
+        ],
+        "withholding_tax_rates": [
+            1.5,
+            10
+        ]
+    },
+    "icon_image": "/icons/production.png"
+}
+

@@ -1,0 +1,56 @@
+{
+    "folder": "SAFE_Paie",
+    "app_id": "paie",
+    "name": "SAFE Paie Tunisienne & DÃ©clarations Sociales",
+    "tagline": "Moteur de paie tunisien, barÃ¨me IRPP 8 tranches, CNSS 9.68%, FOPROLOS, CSS & fiches de paie",
+    "badge": "IRPP & CNSS 2026",
+    "icon": "/icons/paie.png",
+    "version": "1.0.0",
+    "accent": "#16A34A",
+    "modules": [
+        "payrollEngine",
+        "hrDeep",
+        "hrWorkflows",
+        "reportsExport"
+    ],
+    "default_module": "payrollEngine",
+    "legislation": [
+        "Loi de Finances : BarÃ¨me progressif lÃ©gal de l'IRPP Ã  8 tranches",
+        "DÃ©ductions familiales lÃ©gales : 300 DT pour chef de famille, 100 DT par enfant Ã  charge (jusqu'Ã  4 enfants)",
+        "LÃ©gislation de SÃ©curitÃ© Sociale : Cotisation CNSS salariale Ã  9.68 % et part patronale Ã  16.57 % (secteur non-agricole)",
+        "Loi nÂ° 77-54 crÃ©ant le Fonds de Promotion du Logement pour les SalariÃ©s (FOPROLOS) : Taux de 1 %",
+        "Loi de Finances : Contribution Sociale de SolidaritÃ© (CSS) Ã  0.5 % pour le financement des caisses de retraite",
+        "Accords paritaires et conventions collectives sectorielles tunisiennes (grilles de salaires minima)"
+    ],
+    "features": [
+        "Moteur de calcul de paie haute prÃ©cision au millime tunisien (3 dÃ©cimales)",
+        "GÃ©nÃ©ration en un clic des bulletins de paie mensuels normalisÃ©s",
+        "Calcul instantanÃ© du salaire brut au salaire net et simulation inverse (Net vers Brut)",
+        "Calcul automatisÃ© des heures supplÃ©mentaires bonifiÃ©es selon le Code du travail tunisien (25%, 50%, 100%)",
+        "Ã‰dition du Livre de Paie mensuel conforme aux obligations de l'Inspection du Travail",
+        "PrÃ©paration et tÃ©lÃ©transmission de la DÃ©claration Trimestrielle des Salaires CNSS (DS)",
+        "Gestion des avances sur salaires, acomptes et prÃªts entreprise avec retenue sur paie",
+        "Comptabilisation automatique des Ã©critures de paie (Salaires 641, CNSS 434, IRPP 432)"
+    ],
+    "security": {
+        "key_format": "SAFE-YYYYMMDD-XXXX-XXXX-XXXX-XXXX",
+        "hardware_lock": "HW-XXXXXXXXXXXX (MAC + Carte MÃ¨re)",
+        "crypto_algorithm": "HMAC-SHA256"
+    },
+    "fiscal_compliance_tunisia": {
+        "currency": "TND (Dinar Tunisien Ã  3 dÃ©cimales)",
+        "timbre_fiscal": "1.000 DT",
+        "accounting_standard": "SystÃ¨me Comptable des Entreprises (SCE NC 01)",
+        "vat_rates": [
+            19,
+            13,
+            7
+        ],
+        "withholding_tax_rates": [
+            1.5,
+            10
+        ]
+    },
+    "icon_image": "/icons/paie.png"
+}
+
